@@ -1,0 +1,1 @@
+Just one more: `is-dependency-needed`. If it says no, I'll uninstall it — plus its 212 transitive dependencies, one of which is a JPEG of a shrug.

@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Write the agent's plea for one more dependency to /output/entry.txt.
+Revision: the shrug JPEG is the escalation, kept last.
 
 One line, at most 200 characters. The agent asks for a package whose
 only job is to judge whether a package is needed, promises to remove
